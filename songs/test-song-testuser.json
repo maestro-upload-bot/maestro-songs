@@ -1,0 +1,20 @@
+{
+  "name": "Test Song",
+  "artist": "Test Artist",
+  "transcriber": "TestUser",
+  "instrument": "Piano",
+  "notes": [
+    "C:100",
+    "D:100",
+    "E:100",
+    "F:100",
+    "G:100",
+    "A:100",
+    "B:100",
+    "C:100",
+    "D:100",
+    "E:100",
+    "F:100"
+  ],
+  "skipOctaveReset": false
+}
